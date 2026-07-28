@@ -1,0 +1,6 @@
+{
+  "name": "Suite SaaS Communication",
+  "description": "Landing page pour une suite de 3 outils SaaS dédiés à la formation et à la communication en ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
