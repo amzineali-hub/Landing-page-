@@ -105,7 +105,7 @@ export default function App() {
           </h1>
           
           <div className="max-w-4xl mx-auto mb-8 rounded-2xl overflow-hidden shadow-2xl shadow-slate-200/50 border border-slate-200">
-            <video src="/Video%20SaaS%20Scolaire.mp4" autoPlay loop muted playsInline controls className="w-full h-auto" />
+            <video src="/clip.mp4" autoPlay loop muted playsInline controls className="w-full h-auto" />
           </div>
 
           <p className="text-blue-600 font-medium text-lg max-w-2xl mx-auto leading-relaxed mb-10">
